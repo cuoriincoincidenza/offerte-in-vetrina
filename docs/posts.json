@@ -2,6 +2,12 @@
   "version": 1,
   "posts": [
     {
+      "id": "ab1755d798af3c42a90b677f675a98d70d1c0645ec6d693ead8dc92dfc521849",
+      "link": "https://www.amazon.it/dp/B0DNMCJHJP?tag=scontis2-21",
+      "description": "Lexar EQ790 SSD, M.2 2280 PCIe Gen4 NVMe SSD, EQ790 1TB | Velocità fino a 7000 MB/s, per Carichi di Lavoro Intensi e Giochi per PC PS5, SSD Interna ad Alte Prestazioni",
+      "createdAt": 1796930798997
+    },
+    {
       "id": "f1580a57d7fa6d050bb5fd7bcd9d11aacbdc7b795c2e89ef0ad005afd01de294",
       "link": "https://www.amazon.it/dp/B0H11N7J3H?tag=amazt2-21",
       "description": null,
