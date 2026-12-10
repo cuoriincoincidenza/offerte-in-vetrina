@@ -2,6 +2,23 @@
   "version": 1,
   "posts": [
     {
+      "id": "f1580a57d7fa6d050bb5fd7bcd9d11aacbdc7b795c2e89ef0ad005afd01de294",
+      "link": "https://www.amazon.it/dp/B0H11N7J3H?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "Temperatura Riscaldamento Attrezzatura Riparazione Elettronica",
+      "createdAt": 1796929258904,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71+1nM57DvL._AC_SL1500_.jpg",
+        "description": "Saldatore a Stagno Kit 80W LED 180-520℃ Temperatura Regolabile 15 in1 · Potente saldatore da 80W con display LED: Saldatore professionale da 80W con indicatore LED e range di temperatura regolabile da 180°C a 520°C per adattarsi a diverse esigenze di saldatura",
+        "price": {
+          "amount": 22.98,
+          "currency": "EUR",
+          "checkedAt": 1796929260768,
+          "expiresAt": 1796936460768
+        }
+      }
+    },
+    {
       "id": "1fb326150f558ec582da22ca87de01135b4802bda438a905cb6ee3eedca579e4",
       "link": "https://www.amazon.it/dp/B0H11N7J3H?tag=amazt2-21",
       "description": "Saldatore a Stagno Kit 80W LED 180-520℃ Temperatura Regolabile 15 in1",
