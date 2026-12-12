@@ -7,7 +7,10 @@
   main{min-height:70vh;padding-block:clamp(2.75rem,6vw,5rem) 4rem}h1{font-size:clamp(2.5rem,7vw,5rem);letter-spacing:-.06em;line-height:1.02;margin:0 0 1.65rem}
   .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,305px),1fr));gap:1.25rem;align-items:start}
   .post{border-radius:1.15rem;background:var(--surface);border:1px solid var(--rule);box-shadow:0 10px 24px #090d143b}.detail .grid{grid-template-columns:minmax(0,42rem)}
-  .photo{border-radius:calc(1.15rem - 1px) calc(1.15rem - 1px) 0 0;aspect-ratio:4/3;background:#f7f7f8;display:grid;place-items:center;padding:1.25rem;color:#26292f}.photo img{width:100%;height:100%;min-height:0;object-fit:contain}
+  .photo{position:relative;border-radius:calc(1.15rem - 1px) calc(1.15rem - 1px) 0 0;aspect-ratio:4/3;background:#f7f7f8;display:grid;place-items:center;padding:1.25rem;color:#26292f}
+  .photo>img{width:100%;height:100%;min-height:0;object-fit:contain}
+  .photo-logo{position:absolute;inset:auto .75rem .75rem auto;width:clamp(3.75rem,24%,6.5rem);aspect-ratio:2.5;overflow:hidden;border-radius:.4rem;background:#fff;box-shadow:0 1px 5px #090d1440;pointer-events:none}
+  .photo-logo img{position:absolute;top:50%;left:50%;width:112%;height:auto;transform:translate(-50%,-50%)}
   .copy{padding:clamp(1rem,3vw,1.4rem);display:grid;gap:.85rem}.published{font-size:.825rem;color:var(--muted)}
   .description p{font-size:1rem;line-height:1.55;margin:0;overflow-wrap:anywhere}.detail .description p{font-size:1.1rem}
   .buy{display:inline-block;background:var(--accent);color:#221912;font-weight:760;padding:.72rem 1rem;border-radius:.6rem;text-decoration:none}.buy:hover{background:#ffcb9f}
@@ -23,6 +26,24 @@
 </style></head><body>
   <header><div class="wrap"><a class="brand" href="./"><span class="mark" aria-hidden="true">O</span>Offerte in Vetrina</a></div></header>
   <main class="wrap"><h1>Ultime offerte</h1><div class="grid"><article class="post">
+    <a class="photo" href="https://www.amazon.it/dp/B0D5MFLFM2?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade" aria-label="Vedi il prodotto su Amazon (link affiliato)">
+    <img src="https://m.media-amazon.com/images/I/71PzTq29oSL._AC_SL1500_.jpg" alt="Foto del prodotto Amazon" loading="lazy" referrerpolicy="no-referrer">
+    <span class="photo-logo" aria-hidden="true"><img src="./assets/logo-oiv.png" alt="" loading="lazy"></span>
+  </a>
+    <div class="copy"><time class="published" datetime="2026-12-12T23:48:52.289Z">Pubblicata il 13 dic 2026</time>
+      <div class="description"><p>Tisane, Selection Box, Set Regalo Tisane e Infusi, 9 Gusti, Deliziose Erbe Biologiche, Ingredienti Naturali, Perfetto come Idea Regalo, con Biglietto Personalizzabile, 45 Filtri · Esplora un mondo di sapori con la Selection Box di Pukka, una collezione straordinaria di tisane,…</p></div>
+      <div class="offer-price"><template data-checked="1797119334059" data-expires="1797126534059"><div class="price">
+    <span class="price-label">Prezzo rilevato sulla pagina Amazon</span>
+    <strong>17,59 €</strong>
+    <div class="price-meta"><time datetime="2026-12-12T23:48:54.059Z">Rilevato il 13 dicembre 2026 alle ore 00:48 CET</time><a href="#informazioni-prezzi">Dettagli sul prezzo</a></div>
+  </div></template><div><p class="price-note">Prezzo da verificare su Amazon</p></div></div>
+      <div class="actions">
+        <div><a class="buy" href="https://www.amazon.it/dp/B0D5MFLFM2?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade">Vedi su Amazon</a>
+        <small class="affiliate">Pubblicità · Link affiliato Amazon</small></div>
+        <a class="permalink" href="./post/5ceb13f73099f35be547b0cad5c631268945b1548ab0e8edda6d1ed1b2036fb4/">Apri il post</a>
+      </div>
+    </div>
+  </article><article class="post">
     
     <div class="copy"><time class="published" datetime="2026-12-12T09:36:38.503Z">Pubblicata il 12 dic 2026</time>
       <div class="description"><p>Prodotto Amazon</p></div>
@@ -56,7 +77,10 @@
       </div>
     </div>
   </article><article class="post">
-    <a class="photo" href="https://www.amazon.it/dp/B0FTLZ71WS?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade" aria-label="Vedi il prodotto su Amazon (link affiliato)"><img src="https://m.media-amazon.com/images/I/61R3rWTlnhL._AC_SL1098_.jpg" alt="Foto del prodotto Amazon" loading="lazy" referrerpolicy="no-referrer"></a>
+    <a class="photo" href="https://www.amazon.it/dp/B0FTLZ71WS?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade" aria-label="Vedi il prodotto su Amazon (link affiliato)">
+    <img src="https://m.media-amazon.com/images/I/61R3rWTlnhL._AC_SL1098_.jpg" alt="Foto del prodotto Amazon" loading="lazy" referrerpolicy="no-referrer">
+    <span class="photo-logo" aria-hidden="true"><img src="./assets/logo-oiv.png" alt="" loading="lazy"></span>
+  </a>
     <div class="copy"><time class="published" datetime="2026-12-10T19:30:56.688Z">Pubblicata il 10 dic 2026</time>
       <div class="description"><p>Traditori a Bordo, gioco di carte di bluff a ruoli segreti, 3-8 giocatori · 🏴 ️ Un party game a identità segreta: bluff, strategia, alleanze e tradimenti, perfetto per le serate di gioco con gli amici o in famiglia.</p></div>
       <div class="offer-price"><template data-checked="1796931058571" data-expires="1796938258571"><div class="price">
@@ -82,7 +106,10 @@
       </div>
     </div>
   </article><article class="post">
-    <a class="photo" href="https://www.amazon.it/dp/B0H11N7J3H?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade" aria-label="Vedi il prodotto su Amazon (link affiliato)"><img src="https://m.media-amazon.com/images/I/71+1nM57DvL._AC_SL1500_.jpg" alt="Foto del prodotto Amazon" loading="lazy" referrerpolicy="no-referrer"></a>
+    <a class="photo" href="https://www.amazon.it/dp/B0H11N7J3H?tag=amazt2-21" rel="sponsored" referrerpolicy="no-referrer-when-downgrade" aria-label="Vedi il prodotto su Amazon (link affiliato)">
+    <img src="https://m.media-amazon.com/images/I/71+1nM57DvL._AC_SL1500_.jpg" alt="Foto del prodotto Amazon" loading="lazy" referrerpolicy="no-referrer">
+    <span class="photo-logo" aria-hidden="true"><img src="./assets/logo-oiv.png" alt="" loading="lazy"></span>
+  </a>
     <div class="copy"><time class="published" datetime="2026-12-10T19:00:58.904Z">Pubblicata il 10 dic 2026</time>
       <div class="description"><p>Saldatore a Stagno Kit 80W LED 180-520℃ Temperatura Regolabile 15 in1 · Potente saldatore da 80W con display LED: Saldatore professionale da 80W con indicatore LED e range di temperatura regolabile da 180°C a 520°C per adattarsi a diverse esigenze di saldatura</p></div>
       <div class="offer-price"><template data-checked="1796929260768" data-expires="1796936460768"><div class="price">
