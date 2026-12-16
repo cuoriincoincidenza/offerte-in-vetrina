@@ -2,6 +2,25 @@
   "version": 1,
   "posts": [
     {
+      "id": "fc447ccac65d70bbcdc956eb38fbe583c3127b9922ac2de4b0959c711c2dcc89",
+      "link": "https://www.amazon.it/dp/B0F3JZ6ZR5?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "adidas Entrada26 LT2 Pantaloni Allenamento",
+      "createdAt": 1797419174222,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61vj-tDNVfL._AC_SL1500_.jpg",
+        "description": "adidas Donna Entrada 26 Training Standard Fit Pants, Team Navy Blue 2/White, L Extra Tall · L'abbigliamento sportivo per il calcio raggiunge nuovi livelli di stile con i pantaloni da allenamento Entrada26 di adidas. Pensati per gli appassionati del bel gioco che apprezzano sia…",
+        "price": {
+          "amount": 23.05,
+          "currency": "EUR",
+          "previous": 23.66,
+          "discount": 3,
+          "checkedAt": 1797419177289,
+          "expiresAt": 1797426377289
+        }
+      }
+    },
+    {
       "id": "d7f63d0af7ec416a6e70e72db7b81e933ecb669368e0dff183d9e65072b646f2",
       "link": "https://www.amazon.it/dp/B0CSCYRQTK?tag=scontis2-21",
       "description": null,
