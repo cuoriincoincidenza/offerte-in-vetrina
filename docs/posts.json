@@ -91,7 +91,15 @@
       "id": "d7f63d0af7ec416a6e70e72db7b81e933ecb669368e0dff183d9e65072b646f2",
       "link": "https://www.amazon.it/dp/B0CSCYRQTK?tag=scontis2-21",
       "description": null,
-      "createdAt": 1797283664077
+      "createdAt": 1797283664077,
+      "amazonPage": {
+        "price": {
+          "amount": 21.99,
+          "currency": "EUR",
+          "checkedAt": 1797446767751,
+          "expiresAt": 1797453967751
+        }
+      }
     },
     {
       "id": "db6ab7a9ab51f6c4058403bc1f86620a4f513b0b5657b02fbec5cfce81c8e3ea",
