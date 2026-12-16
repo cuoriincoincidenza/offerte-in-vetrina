@@ -140,9 +140,9 @@
       const discount = parseInt(price?.querySelector('.discount')?.textContent.slice(1)) || 0;
       const key = { low: Number(amount), high: -Number(amount), discount: -discount }[sort.value];
       const date = Date.parse(card.querySelector('.published')?.dateTime) || 0;
-      visible.push({ card, key: Number.isFinite(key) ? key : Infinity, date });
+      visible.push({ card, key: Number.isFinite(key) ? key : Infinity, date, expired: card.hasAttribute('data-expired') });
     }
-    visible.sort((a,b) => a.key - b.key || b.date - a.date);
+    visible.sort((a,b) => a.expired - b.expired || a.key - b.key || b.date - a.date);
     visible.forEach(({ card }, i) => { card.style.order = i; });
     const empty = document.querySelector('.empty');
     empty.hidden = visible.length > 0;
