@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "4922a3444bbfa440fb5a3e6bca98e6945379387cba894cb0d617d54871fa8d9e",
+      "link": "https://www.amazon.it/dp/B0B2MQTHL7?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797435642729,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51eMMRSLaaL._AC_SL1500_.jpg",
+        "description": "JBL Quantum TWS, Auricolari Esports Gaming, Nero · Con le cuffie in ear senza fili JBL Quantum TWS potrai tuffarti nei tuoi giochi grazie alla tecnologia JBL QuantumSURROUND su PC, per un'esperienza di gaming immersiva con un audio puro e di qualità",
+        "price": {
+          "amount": 53.99,
+          "currency": "EUR",
+          "checkedAt": 1797435646092,
+          "expiresAt": 1797442846092
+        }
+      }
+    },
+    {
       "id": "3b5e5ef5e4c3dff9b060539e074cc96f28d54e5314a1a4a999e3a31cd8f4c911",
       "link": "https://www.amazon.it/dp/B0B2MQTHL7?tag=amazt2-21",
       "description": null,
