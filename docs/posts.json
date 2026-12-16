@@ -2,6 +2,25 @@
   "version": 1,
   "posts": [
     {
+      "id": "c104274562720e18eabd4ec09bd237c4c81acf268da48909e3ae0744ce14bf63",
+      "link": "https://www.amazon.it/dp/B07BMP1HGX?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "Amazon Essentials Lightweight Water Resistant Giubbotto",
+      "createdAt": 1797462213961,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/81oZDg-LAwL._AC_SL1500_.jpg",
+        "description": "Amazon Essentials Piumino con Cappuccio Ripiegabile, Leggero e Idrorepellente Donna · Un marchio Amazon: cappottino, questo è un capo essenziale per il guardaroba invernale",
+        "price": {
+          "amount": 30.29,
+          "currency": "EUR",
+          "previous": 37.4,
+          "discount": 19,
+          "checkedAt": 1797462217767,
+          "expiresAt": 1797469417767
+        }
+      }
+    },
+    {
       "id": "4ca308ad88c91217adda52119068a2009d32ece2473e74897b7191cd564a6007",
       "link": "https://www.amazon.it/dp/B0B2MQTHL7?tag=amazt2-21",
       "description": null,
