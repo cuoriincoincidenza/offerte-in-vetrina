@@ -99,12 +99,12 @@
         "photo": "https://m.media-amazon.com/images/I/61vj-tDNVfL._AC_SL1500_.jpg",
         "description": "adidas Donna Entrada 26 Training Standard Fit Pants, Team Navy Blue 2/White, L Extra Tall · L'abbigliamento sportivo per il calcio raggiunge nuovi livelli di stile con i pantaloni da allenamento Entrada26 di adidas. Pensati per gli appassionati del bel gioco che apprezzano sia…",
         "price": {
-          "amount": 23.05,
+          "amount": 19.45,
           "currency": "EUR",
           "previous": 23.66,
-          "discount": 3,
-          "checkedAt": 1797507331245,
-          "expiresAt": 1797514531245
+          "discount": 18,
+          "checkedAt": 1797528958290,
+          "expiresAt": 1797536158290
         }
       }
     },
