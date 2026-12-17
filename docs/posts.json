@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "cdda8d05acc53f12c233ad80c4ce795dd422c25d900f7dbdfb53cd7c732d632d",
+      "link": "https://www.amazon.it/dp/B0DC12DXV4?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797517810604,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/81m2IY4qoUL._AC_SL1500_.jpg",
+        "description": "Skechers Hotshot Kickoff Scarpe da ginnasticaDonna · Duraleather e Suede Overlay Lace-Up con Memory Foam raffreddata ad aria.",
+        "price": {
+          "amount": 36.67,
+          "currency": "EUR",
+          "previous": 59.95,
+          "discount": 39,
+          "checkedAt": 1797517814253,
+          "expiresAt": 1797525014253
+        }
+      }
+    },
+    {
       "id": "c104274562720e18eabd4ec09bd237c4c81acf268da48909e3ae0744ce14bf63",
       "link": "https://www.amazon.it/dp/B07BMP1HGX?tag=amazt2-21",
       "description": null,
