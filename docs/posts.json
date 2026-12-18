@@ -99,12 +99,12 @@
         "photo": "https://m.media-amazon.com/images/I/61OJkcCvtHL._AC_SL1500_.jpg",
         "description": "adidas Entrada26 Jersey Maglia (Manica Corta) Uomo (Pacco da 1) · Lo sport ci mantiene in forma. Ti tiene consapevole. Ci riunisce. Attraverso lo sport abbiamo il potere di cambiare la vita. Che sia attraverso storie di atleti ispiratori. Ti aiuta ad alzarti e muoverti.…",
         "price": {
-          "amount": 12.49,
+          "amount": 11.99,
           "currency": "EUR",
           "previous": 18,
-          "discount": 31,
-          "checkedAt": 1797611156388,
-          "expiresAt": 1797618356388
+          "discount": 33,
+          "checkedAt": 1797621974437,
+          "expiresAt": 1797629174437
         }
       }
     },
