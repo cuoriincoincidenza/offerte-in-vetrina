@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "c1b489726da4a98f8c0d6b7877fe9d717552ce9b045b25739fb7009d7cd92fda",
+      "link": "https://www.amazon.it/dp/B0GF23DNNN?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797591447657,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/81zSC2jOVdL._AC_SL1500_.jpg",
+        "description": "Calvin Klein Essential Mw Short Down Puffer Lv047h500g Giacche Donna (Pacco da 1) · Sinonimo di lusso rilassato e raffinata semplicità, Calvin Klein è venerata dai sofisticati metropolitani dal 1968. Mezzo secolo dopo, Calvin Klein conserva la sua originale affinità con linee…",
+        "price": {
+          "amount": 114.99,
+          "currency": "EUR",
+          "previous": 229.9,
+          "discount": 50,
+          "checkedAt": 1797591450916,
+          "expiresAt": 1797598650916
+        }
+      }
+    },
+    {
       "id": "9fdff153af75158125be2b1ac2260893e592c4a2f7a2b87c356a99a9492114ff",
       "link": "https://www.amazon.it/dp/B074CTBGT2?tag=amazt2-21",
       "description": null,
