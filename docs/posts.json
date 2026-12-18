@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "4aedff0bbdc9b6f0264f4ae0f08302f0dba02a0fe57ce2d2ce3d9a6d64ccf220",
+      "link": "https://www.amazon.it/dp/B0B8M43Z4J?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797595308974,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61TXO8C2sCL._AC_SL1500_.jpg",
+        "description": "CALVIN KLEIN ETERNITY FOR MEN Eau de Parfum | Perfume de hombre con notas de lavanda orgánica y extracto de ron | Fragancia duradera · Accattivante Moderno Fresco o Lavanda biologica o Estratto di rum o Assoluta di vaniglia",
+        "price": {
+          "amount": 38.77,
+          "currency": "EUR",
+          "checkedAt": 1797595312633,
+          "expiresAt": 1797602512633
+        }
+      }
+    },
+    {
       "id": "c1b489726da4a98f8c0d6b7877fe9d717552ce9b045b25739fb7009d7cd92fda",
       "link": "https://www.amazon.it/dp/B0GF23DNNN?tag=amazt2-21",
       "description": null,
