@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "9fdff153af75158125be2b1ac2260893e592c4a2f7a2b87c356a99a9492114ff",
+      "link": "https://www.amazon.it/dp/B074CTBGT2?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797589468640,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71o5LU8YDGL._AC_SL1500_.jpg",
+        "description": "maamgic Sciarpa Donna Invernale, Regalo Natale per Donna Stola, Calda Stola · Morbida e Soffice da avvolgere nelle mattine e serate piu freshe per tutte le stagioni.",
+        "price": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "previous": 19.99,
+          "discount": 50,
+          "checkedAt": 1797589472161,
+          "expiresAt": 1797596672161
+        }
+      }
+    },
+    {
       "id": "ad03b3871c87d3451489fd521eed81324f101b9270965464ae4f914e38a8641b",
       "link": "https://www.amazon.it/dp/B0F55J8T59?tag=amazt2-21",
       "description": null,
