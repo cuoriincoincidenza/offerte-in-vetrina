@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "667ce72e8d9a5efe7cd645da4822827dcafd26187f7ec42b055fdba6dea10961",
+      "link": "https://www.amazon.it/dp/B0GF9QT2RS?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797589445749,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61E043AVq6L._AC_SL1500_.jpg",
+        "description": "Tommy Hilfiger Brand Love RWB Graphic Tee Mw0mw44875 Maglietta S/S Uomo (Pacco da 1) · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici…",
+        "price": {
+          "amount": 15.05,
+          "currency": "EUR",
+          "previous": 39.9,
+          "discount": 62,
+          "checkedAt": 1797589449193,
+          "expiresAt": 1797596649193
+        }
+      }
+    },
+    {
       "id": "cdda8d05acc53f12c233ad80c4ce795dd422c25d900f7dbdfb53cd7c732d632d",
       "link": "https://www.amazon.it/dp/B0DC12DXV4?tag=amazt2-21",
       "description": null,
