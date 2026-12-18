@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "737973b89cf52deb07d909d9957be3d391dfb8ea0f24b3bfa0dc287d9568d5a4",
+      "link": "https://www.amazon.it/dp/B0CZ88VJWR?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797589455293,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/91+c-6TARZL._AC_SL1500_.jpg",
+        "description": "Skechers Donna Max Cushioning Endeavour Hallandale Slip-in ALLENATRICE · Prova un comfort eccezionale con queste scarpe da ginnastica Skechers Max Cushioning Endeavour progettate specificamente per la massima ammortizzazione per le donne. Queste innovative scarpe sportive…",
+        "price": {
+          "amount": 110,
+          "currency": "EUR",
+          "checkedAt": 1797589459000,
+          "expiresAt": 1797596659000
+        }
+      }
+    },
+    {
       "id": "667ce72e8d9a5efe7cd645da4822827dcafd26187f7ec42b055fdba6dea10961",
       "link": "https://www.amazon.it/dp/B0GF9QT2RS?tag=amazt2-21",
       "description": null,
