@@ -1,3 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 62">
-  <path d="M22 4H48L32 26H49L8 59L18 36H3Z" fill="#ffd21c" stroke="#151516" stroke-width="4.6" stroke-linejoin="round"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 116" role="img" aria-labelledby="name">
+  <title id="name">IS · Intrallazzi Smanettosi</title>
+  <g stroke-linejoin="round" fill="#151516">
+    <path d="M47 6H84L62 30H83L24 69 40 44H19Z" fill="#ffd21c" stroke="#151516" stroke-width="8"/>
+    <path d="M48 40H60L38 54Z" fill="#ffa900"/>
+    <path d="M50 13H66L49 18 33 33Z" fill="#fff5a8"/>
+    <path d="M6 22H28L22 30H3ZM73 51H96L92 59H62Z"/>
+    <g transform="translate(0 78) skewX(-12)">
+      <path d="M14 0H46V9H36V26H46V35H14V26H24V9H14Z"/>
+      <path d="M59 0H96L92 9H63V13H86L93 20V28L86 35H49L53 26H81V22H58L51 15V7Z"/>
+    </g>
+  </g>
 </svg>
