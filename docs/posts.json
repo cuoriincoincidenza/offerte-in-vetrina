@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "695f448894af51561a3cebbeb619077c57a4a423130aaa1a5550e03946eeb955",
+      "link": "https://www.amazon.it/dp/B0GCDCTL2R?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797614927432,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61DYDcyE1yL._AC_SL1500_.jpg",
+        "description": "HUGO, Cappello, Unisex, Nero, 56 · Cappellino in twill di cotone. Stemma in gomma di marca. Chiusura con fibbia in metallo regolabile con etichetta tessuta sul retro.",
+        "price": {
+          "amount": 19.36,
+          "currency": "EUR",
+          "previous": 26.2,
+          "discount": 26,
+          "checkedAt": 1797614930719,
+          "expiresAt": 1797622130719
+        }
+      }
+    },
+    {
       "id": "4aedff0bbdc9b6f0264f4ae0f08302f0dba02a0fe57ce2d2ce3d9a6d64ccf220",
       "link": "https://www.amazon.it/dp/B0B8M43Z4J?tag=amazt2-21",
       "description": null,
