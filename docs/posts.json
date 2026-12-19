@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "f42ce11f5970dc89fec1ddfac49706e1153036957741ff445e0a2774df303798",
+      "link": "https://www.amazon.it/dp/B0DJ2ZB1HC?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797675403783,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61AnL3TtuuL._AC_SL1500_.jpg",
+        "description": "American Tourister Dashpop Disney Trolley da cabina, 55 cm | Mickey Pop Letters, trolley rigido espandibile, 41/47 L, con lucchetto TSA · Doppio tubo",
+        "price": {
+          "amount": 69.99,
+          "currency": "EUR",
+          "checkedAt": 1797675407317,
+          "expiresAt": 1797682607317
+        }
+      }
+    },
+    {
       "id": "434ea5e2473d0f7d78c7374e54fe051d413ab23a911bb2bf669bed2c894ca1ab",
       "link": "https://www.amazon.it/dp/B0FPR7TXKT?tag=amazt2-21",
       "description": null,
