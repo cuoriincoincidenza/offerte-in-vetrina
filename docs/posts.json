@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "0db52b005dfe42f105f350826696f8ac5929b7308336985176592ffe032ca126",
+      "link": "https://www.amazon.it/dp/B0GFB1V3P1?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797675560939,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/618oMXLRPOL._AC_SL1500_.jpg",
+        "description": "Tommy Hilfiger Uomo T-Shirt Maniche Corte Slim Fit, Verde (Ornamental Green), XL · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici sono…",
+        "price": {
+          "amount": 29.14,
+          "currency": "EUR",
+          "checkedAt": 1797675564490,
+          "expiresAt": 1797682764490
+        }
+      }
+    },
+    {
       "id": "f42ce11f5970dc89fec1ddfac49706e1153036957741ff445e0a2774df303798",
       "link": "https://www.amazon.it/dp/B0DJ2ZB1HC?tag=amazt2-21",
       "description": null,
