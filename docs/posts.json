@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "7ca0cfb71ae1e3c5da88c360593513f23524b9053be19622ff23642be7b5e9ef",
+      "link": "https://www.amazon.it/dp/B0GNG6LJWW?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797679084266,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51xzPYDrdfL._AC_SL1500_.jpg",
+        "description": "Liu Jo Lj830s Occhiali Donna (Pacco da 1) · Realizzati in acetato di alta qualità, questi occhiali da sole Liu Jo uniscono una forma elegante a sottili aste arricchite dal logo intramontabile del brand—un richiamo alla raffinatezza discreta. Disponibili in quattro varianti di…",
+        "price": {
+          "amount": 86.01,
+          "currency": "EUR",
+          "checkedAt": 1797679087773,
+          "expiresAt": 1797686287773
+        }
+      }
+    },
+    {
       "id": "0db52b005dfe42f105f350826696f8ac5929b7308336985176592ffe032ca126",
       "link": "https://www.amazon.it/dp/B0GFB1V3P1?tag=amazt2-21",
       "description": null,
