@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "a6f02d3363d2d946df4a644166635ab1267b523473525f0013b28de668a2e634",
+      "link": "https://www.amazon.it/dp/B0F2GQX3MS?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797769281151,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/613rom3TVoL._AC_SL1500_.jpg",
+        "description": "adidas Unisex Scarpe STREETTALK · Queste scarpe Street Talk sono per coloro che vogliono fare una dichiarazione. Chiedono all'eredità adidas per creare un look audace e connesso allo stile sportivo. La tomaia in pelle sintetica è resistente e la suola in gomma e la punta a…",
+        "price": {
+          "amount": 35.95,
+          "currency": "EUR",
+          "previous": 65,
+          "discount": 45,
+          "checkedAt": 1797769284701,
+          "expiresAt": 1797776484701
+        }
+      }
+    },
+    {
       "id": "4d186fcfa033d878aaf7c18a6eff446a57e9500c6dc0f0636c9c11b9ca7a1494",
       "link": "https://www.amazon.it/dp/B0GFB1LTJT?tag=amazt2-21",
       "description": null,
