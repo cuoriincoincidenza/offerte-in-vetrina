@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "344a0023d27c1677ada22768a05dd4c645ea1c596e6d92eb89dbde5879c1d5e6",
+      "link": "https://www.amazon.it/dp/B0FQHGFR5W?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797769728369,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/614rbpIhhJL._AC_SL1500_.jpg",
+        "description": "NIKE Unisex BLACK/BLACK/WHITE Heritage Eugene Wintered Backpack 2.0 One Size · Il passante per il trasporto ti offre un'alternativa per portare la borsa.",
+        "price": {
+          "amount": 38.49,
+          "currency": "EUR",
+          "checkedAt": 1797769731872,
+          "expiresAt": 1797776931872
+        }
+      }
+    },
+    {
       "id": "a6f02d3363d2d946df4a644166635ab1267b523473525f0013b28de668a2e634",
       "link": "https://www.amazon.it/dp/B0F2GQX3MS?tag=amazt2-21",
       "description": null,
