@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "a0301a60fd0da3b894b8c7c7fc2fa354b35dac482603e3366463f86fc843f3f8",
+      "link": "https://www.amazon.it/dp/B0F24QB1T7?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797792067645,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51BTw9g8bqL._AC_SL1000_.jpg",
+        "description": "Fossil Orologio Crosby da uomo, movimento al quarzo con data a tre lancette e cinturino in acciaio inossidabile",
+        "price": {
+          "amount": 75.45,
+          "currency": "EUR",
+          "previous": 179,
+          "discount": 58,
+          "checkedAt": 1797792071371,
+          "expiresAt": 1797799271371
+        }
+      }
+    },
+    {
       "id": "7633e2f03d981801ad5a914cbbdbebb0d638ab897d1eab2513a052f4d1db9f27",
       "link": "https://www.amazon.it/dp/B0947GLK9G?tag=amazt2-21",
       "description": null,
