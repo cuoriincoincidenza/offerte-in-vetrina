@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "4d186fcfa033d878aaf7c18a6eff446a57e9500c6dc0f0636c9c11b9ca7a1494",
+      "link": "https://www.amazon.it/dp/B0GFB1LTJT?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797757692786,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71+KEx9cTXL._AC_SL1500_.jpg",
+        "description": "Tommy Hilfiger Ess Seasonal Fleece Hoody Mw0mw39997 Felpa con Cappuccio Uomo (Pacco da 1) · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici…",
+        "price": {
+          "amount": 53.77,
+          "currency": "EUR",
+          "previous": 109.9,
+          "discount": 51,
+          "checkedAt": 1797757696390,
+          "expiresAt": 1797764896390
+        }
+      }
+    },
+    {
       "id": "83ab583b79e4e3ba8f13f5f19f7ea5a9f8a20d5860aa9249c020b8b8ea609cfa",
       "link": "https://www.amazon.it/dp/B0H5WVHHLL?tag=amazt2-21",
       "description": null,
