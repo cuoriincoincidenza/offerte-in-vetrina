@@ -2,6 +2,23 @@
   "version": 1,
   "posts": [
     {
+      "id": "c7b577123e70a4f1993092f07fe4ad0d8d7c5d98841c5203883cbec2f4eba01d",
+      "link": "https://www.amazon.it/dp/B01IUIH34E?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "Santa Maria Medium messicano totale",
+      "createdAt": 1797878518805,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/91v2+YORvWL._AC_SL1500_.jpg",
+        "description": "Santa Maria Tex Mex Mexican style Chili Beans Medium 410 g · 📦 CONTENUTO - A casa riceverai una latta da 410 g di Mexican Chili Beans Santa Maria. Fagioli al chili da utilizzare come condimento per tacos, burritos, fajitas o tortillas. Piatto tipico della cucina Tex - Mex. Per…",
+        "price": {
+          "amount": 2.39,
+          "currency": "EUR",
+          "checkedAt": 1797878522713,
+          "expiresAt": 1797885722713
+        }
+      }
+    },
+    {
       "id": "8b702068ab9494156b76a4db5567a4bcbd7b50afea65787a6dcf26e97df44c82",
       "link": "https://www.amazon.it/dp/B0CP855HDX?tag=amazt2-21",
       "description": null,
