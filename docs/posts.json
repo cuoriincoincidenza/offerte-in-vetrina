@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "292b0070ef846d7562d30441469c2cb3a4970bd6f13f30c60f8507bd96c9f81f",
+      "link": "https://www.amazon.it/dp/B092D7S76D?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797857446253,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51C7e2BuaeL._AC_SL1200_.jpg",
+        "description": "PUMA teamRISE Training Poly Jacket, Giacca sportiva Uomo · Questo capo della collezione teamRISE coniuga design contemporaneo e tessuti dalle prestazioni elevate per rispondere alle esigenze della tua squadra, a qualsiasi livello. Allenati senza rinunciare alla classe con…",
+        "price": {
+          "amount": 27.99,
+          "currency": "EUR",
+          "previous": 39.95,
+          "discount": 30,
+          "checkedAt": 1797857449835,
+          "expiresAt": 1797864649835
+        }
+      }
+    },
+    {
       "id": "cbd6ff51c0947364efc42e07955a31f3844b5b77811bf9ab0d08ee5d93239f57",
       "link": "https://www.amazon.it/dp/B0DSWHP3DH?tag=amazt2-21",
       "description": null,
