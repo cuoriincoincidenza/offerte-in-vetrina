@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "f38751b2779808b375fecb7a85cf7f8d4dee439390e57a0640032f312360ad22",
+      "link": "https://www.amazon.it/dp/B0DLRBYGQD?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797860349718,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71gVP9C+6NL._AC_SL1500_.jpg",
+        "description": "Columbia Powder Pass Hooded Jacket, Piumino Con Cappuccio Uomo · Giacca idrorepellente da uomo con cappuccio, Ideale per le giornate fredde in città, escursioni e altre attività all'aria aperta, Taglio Active - Pratica cerniera a tutta lunghezza, 2 tasche con cerniera per…",
+        "price": {
+          "amount": 64.7,
+          "currency": "EUR",
+          "previous": 130,
+          "discount": 50,
+          "checkedAt": 1797860353711,
+          "expiresAt": 1797867553711
+        }
+      }
+    },
+    {
       "id": "6c4da0060741e9aafa7f82d10b606a86f98f912b05bf796a7615d00944b0debb",
       "link": "https://www.amazon.it/dp/B0G2XS2FJS?tag=amazt2-21",
       "description": null,
