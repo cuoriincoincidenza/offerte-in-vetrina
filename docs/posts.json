@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "cbd6ff51c0947364efc42e07955a31f3844b5b77811bf9ab0d08ee5d93239f57",
+      "link": "https://www.amazon.it/dp/B0DSWHP3DH?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797855992496,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61YYd6tPQSL._AC_SL1500_.jpg",
+        "description": "Tommy Jeans Uomo Pantaloni da Jogging Slim Fit Flag con Coulisse · Tommy Jeans è un marchio americano che combina il classico stile americano con un tocco giovanile e contemporaneo. Nata come sub-brand dell'iconica etichetta Tommy Hilfiger, Tommy Jeans è sinonimo di moda…",
+        "price": {
+          "amount": 28.1,
+          "currency": "EUR",
+          "previous": 59.9,
+          "discount": 53,
+          "checkedAt": 1797855995871,
+          "expiresAt": 1797863195871
+        }
+      }
+    },
+    {
       "id": "3055736cced9b89dfd20ffcd545b6d62d46812a251ff2bde1e3d557358ffcaf2",
       "link": "https://www.amazon.it/dp/B0F9PH7PDC?tag=amazt2-21",
       "description": null,
