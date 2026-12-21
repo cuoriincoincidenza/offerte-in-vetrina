@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "8b702068ab9494156b76a4db5567a4bcbd7b50afea65787a6dcf26e97df44c82",
+      "link": "https://www.amazon.it/dp/B0CP855HDX?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797871132478,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/41a-ym38W2L._AC_SL1000_.jpg",
+        "description": "Under Armour Uomo Edge Leather Shoes · UA Edge LTHR3028375-001 9,5",
+        "price": {
+          "amount": 34.97,
+          "currency": "EUR",
+          "previous": 70,
+          "discount": 50,
+          "checkedAt": 1797871136114,
+          "expiresAt": 1797878336114
+        }
+      }
+    },
+    {
       "id": "e4b0cff7890142e4efec2ba5525ce22a5d8d9c0c10e5a21d4f81510119375bed",
       "link": "https://www.amazon.it/dp/B0CZXTHLYZ?tag=amazt2-21",
       "description": null,
