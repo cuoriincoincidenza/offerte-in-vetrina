@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "936376e59114255681e8aa1459c33c7d5ab04aa535be1e2c0984481eeaf7a8d7",
+      "link": "https://www.amazon.it/dp/B0F9YQZ485?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797863101672,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61d5Lh8Q1ML._AC_SL1500_.jpg",
+        "description": "Love Moschino Ja10101g1oig0750, Mocassino Basso Donna · SCARPAD.FLAT15 CROSTA",
+        "price": {
+          "amount": 26.84,
+          "currency": "EUR",
+          "previous": 165,
+          "discount": 84,
+          "checkedAt": 1797863105228,
+          "expiresAt": 1797870305228
+        }
+      }
+    },
+    {
       "id": "f38751b2779808b375fecb7a85cf7f8d4dee439390e57a0640032f312360ad22",
       "link": "https://www.amazon.it/dp/B0DLRBYGQD?tag=amazt2-21",
       "description": null,
