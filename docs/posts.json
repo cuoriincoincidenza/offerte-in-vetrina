@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "3055736cced9b89dfd20ffcd545b6d62d46812a251ff2bde1e3d557358ffcaf2",
+      "link": "https://www.amazon.it/dp/B0F9PH7PDC?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797850613659,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/713GPRPD8IL._AC_SL1500_.jpg",
+        "description": "NIKE M Nk Park26 Rain Jkt Giacca antipioggia Uomo (Pacco da 1) · La Nike Park 26 Men's Rain Jacket è progettata per offrire protezione durante le attività calcistiche. Realizzata in poliestere, è leggera e pratica, con un cappuccio integrato per una protezione aggiuntiva.…",
+        "price": {
+          "amount": 32.83,
+          "currency": "EUR",
+          "checkedAt": 1797850617069,
+          "expiresAt": 1797857817069
+        }
+      }
+    },
+    {
       "id": "d549e60c3531b877ff39c21bb7be7e4a5e57066f9c766113f66e5bbb35b17f0d",
       "link": "https://www.amazon.it/dp/B0DKY3MPQL?tag=amazt2-21",
       "description": null,
