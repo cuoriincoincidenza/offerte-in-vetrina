@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "e4b0cff7890142e4efec2ba5525ce22a5d8d9c0c10e5a21d4f81510119375bed",
+      "link": "https://www.amazon.it/dp/B0CZXTHLYZ?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797866060856,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61sUkx4hWZL._AC_SL1500_.jpg",
+        "description": "Adidas Uomo Essential Three Stripes Woven Pant · 0",
+        "price": {
+          "amount": 22.69,
+          "currency": "EUR",
+          "previous": 26.01,
+          "discount": 13,
+          "checkedAt": 1797866064306,
+          "expiresAt": 1797873264306
+        }
+      }
+    },
+    {
       "id": "fce54cbc545b4dc90bf8183fbff4f43548dbf6c5060c3c119f7c14934ada5b20",
       "link": "https://www.amazon.it/dp/B0FX55ZJBP?tag=amazt2-21",
       "description": null,
