@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "fce54cbc545b4dc90bf8183fbff4f43548dbf6c5060c3c119f7c14934ada5b20",
+      "link": "https://www.amazon.it/dp/B0FX55ZJBP?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797864315354,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71MRs+6dScL._AC_SL1500_.jpg",
+        "description": "Vans Old Skool - Zaino unisex Old Skool, alluminio., M · Shell/FODERA: 100% POLIESTERE, RIVESTIMENTO POLIURETANO, EOD",
+        "price": {
+          "amount": 19.1,
+          "currency": "EUR",
+          "checkedAt": 1797864318974,
+          "expiresAt": 1797871518974
+        }
+      }
+    },
+    {
       "id": "936376e59114255681e8aa1459c33c7d5ab04aa535be1e2c0984481eeaf7a8d7",
       "link": "https://www.amazon.it/dp/B0F9YQZ485?tag=amazt2-21",
       "description": null,
