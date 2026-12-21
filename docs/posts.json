@@ -137,7 +137,8 @@
           "checkedAt": 1797855995871,
           "expiresAt": 1797863195871
         }
-      }
+      },
+      "expiredAt": 1797868626908
     },
     {
       "id": "3055736cced9b89dfd20ffcd545b6d62d46812a251ff2bde1e3d557358ffcaf2",
@@ -291,8 +292,8 @@
           "currency": "EUR",
           "previous": 110,
           "discount": 30,
-          "checkedAt": 1797836123148,
-          "expiresAt": 1797843323148
+          "checkedAt": 1797868693117,
+          "expiresAt": 1797875893117
         }
       }
     },
@@ -309,8 +310,8 @@
           "currency": "EUR",
           "previous": 29.99,
           "discount": 30,
-          "checkedAt": 1797847009211,
-          "expiresAt": 1797854209211
+          "checkedAt": 1797868660085,
+          "expiresAt": 1797875860085
         }
       }
     },
