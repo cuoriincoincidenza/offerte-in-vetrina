@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "d549e60c3531b877ff39c21bb7be7e4a5e57066f9c766113f66e5bbb35b17f0d",
+      "link": "https://www.amazon.it/dp/B0DKY3MPQL?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797850576948,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/41m9wRlc5dL._AC_SL1500_.jpg",
+        "description": "Hugo Blue2_naolo Maglia Uomo · BLUE2_Naolo",
+        "price": {
+          "amount": 41.99,
+          "currency": "EUR",
+          "checkedAt": 1797850580566,
+          "expiresAt": 1797857780566
+        }
+      }
+    },
+    {
       "id": "4f179d03df35d1919c0f8d263e15dc0e1aaf8dbedcacba903292e6ffd1f4bc14",
       "link": "https://www.amazon.it/dp/B0FVXHJYD3?tag=amazt2-21",
       "description": null,
