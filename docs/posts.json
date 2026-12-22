@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "9e936ea63f3b14bb8ff825ffaa5d941a4addafe878dc32f75c209c7cf12a20fc",
+      "link": "https://www.amazon.it/dp/B071DM6C5D?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797929334620,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71Sbwbl5xlL._AC_SL1500_.jpg",
+        "description": "LIEBESKIND",
+        "price": {
+          "amount": 25.69,
+          "currency": "EUR",
+          "previous": 29.21,
+          "discount": 12,
+          "checkedAt": 1797929338144,
+          "expiresAt": 1797936538144
+        }
+      }
+    },
+    {
       "id": "80bba931b3674d444eac24bb710a1b6a668be4905dc89a6f0660f1f2c72c372e",
       "link": "https://www.amazon.it/dp/B0FXMX8DM4?tag=amazt2-21",
       "description": null,
