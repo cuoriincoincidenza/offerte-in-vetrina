@@ -2,6 +2,23 @@
   "version": 1,
   "posts": [
     {
+      "id": "83a674459c1a9c8381e743d5313bf341cdc684b07d5616d92f3ad371f5e52513",
+      "link": "https://www.amazon.it/dp/B0DL33CV49?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "FOLGEMIR Retroilluminazione LED metro LEDs",
+      "createdAt": 1797921319248,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/713S-4dmcvL._AC_SL1500_.jpg",
+        "description": "Retroilluminazione TV LED, 1 metro 60 LEDs – Bianca Freddo, Striscia luminosa LED, Adatto per HDTV e PC a schermo piatto, Flessibile, non impermeabile - IP20 [Classe di efficienza energetica A] · Striscia LED USB, che viene principalmente utilizzata per la decorazione di sfondo…",
+        "price": {
+          "amount": 8.99,
+          "currency": "EUR",
+          "checkedAt": 1797921323211,
+          "expiresAt": 1797928523211
+        }
+      }
+    },
+    {
       "id": "c7b577123e70a4f1993092f07fe4ad0d8d7c5d98841c5203883cbec2f4eba01d",
       "link": "https://www.amazon.it/dp/B01IUIH34E?tag=amazt2-21",
       "description": null,
