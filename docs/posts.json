@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "1fdad08ec182d2299c7f43f21c29e4db5aab8e5562fe3a986a8d1f40b7992ee5",
+      "link": "https://www.amazon.it/dp/B00I52GUEU?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1797922364000,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51i8EpHjWGL._AC_SL1000_.jpg",
+        "description": "Emporio Armani Orologio da donna,",
+        "price": {
+          "amount": 94.96,
+          "currency": "EUR",
+          "previous": 117.23,
+          "discount": 19,
+          "checkedAt": 1797922367386,
+          "expiresAt": 1797929567386
+        }
+      }
+    },
+    {
       "id": "83a674459c1a9c8381e743d5313bf341cdc684b07d5616d92f3ad371f5e52513",
       "link": "https://www.amazon.it/dp/B0DL33CV49?tag=amazt2-21",
       "description": null,
