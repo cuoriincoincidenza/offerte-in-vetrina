@@ -133,10 +133,10 @@
         "photo": "https://m.media-amazon.com/images/I/71Eb3j7EklL._AC_SL1500_.jpg",
         "description": "Tommy Hilfiger - Denton 1985 Pima Cotton Mw0mw25964, Pantaloni Chino Uomo · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici sono…",
         "price": {
-          "amount": 60.25,
+          "amount": 60.22,
           "currency": "EUR",
-          "checkedAt": 1797890967854,
-          "expiresAt": 1797898167854
+          "checkedAt": 1797901790504,
+          "expiresAt": 1797908990504
         }
       }
     },
