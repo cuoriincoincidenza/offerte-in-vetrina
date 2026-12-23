@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "25119390a3bf0f634bf19c0dc6a12a3c4ae0c931cf82430a0b0d16f3059954ee",
+      "link": "https://www.amazon.it/dp/B0FR9GH96W?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798029438688,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71q7SXnjBaL._AC_SL1500_.jpg",
+        "description": "JACK & JONES Jacjimmy Solid Trunks 10 Pack Boxer a Pantaloncino Uomo (Pacco da 10) · Boxer da uomo della marca danese Jack & Jones.",
+        "price": {
+          "amount": 26.9,
+          "currency": "EUR",
+          "checkedAt": 1798029442108,
+          "expiresAt": 1798036642108
+        }
+      }
+    },
+    {
       "id": "52c86df925952d86d0245ab5ec209c42315bc4f0151f27854a135b69a17e6f69",
       "link": "https://www.amazon.it/dp/B0CR3G71KW?tag=amazt2-21",
       "description": null,
