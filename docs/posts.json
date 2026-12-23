@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "baf8964496fc7e2562001f76fe27b399996c1cf2c10f98b20e859c6dfc8fd999",
+      "link": "https://www.amazon.it/dp/B0FY6MNVL8?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798012566267,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61-enNw6-JL._AC_SL1500_.jpg",
+        "description": "Boss Polo da Uomo · PL_Union Paddy 10255848 01.",
+        "price": {
+          "amount": 20.7,
+          "currency": "EUR",
+          "checkedAt": 1798012569600,
+          "expiresAt": 1798019769600
+        }
+      }
+    },
+    {
       "id": "014f4fc6e90ec11351766289a1567850ce86bd5c5272f8aacb149a84d3f7e8b1",
       "link": "https://www.amazon.it/dp/B0FCKSJ63B?tag=amazt2-21",
       "description": null,
