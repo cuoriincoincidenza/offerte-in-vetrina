@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "a63b8873734ffe3d938ab5d05dc945815f5ed1abcd988814b53edb65c621ea0c",
+      "link": "https://www.amazon.it/dp/B0FY6K3FJ9?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798021289715,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61hVvvw5rtL._AC_SL1500_.jpg",
+        "description": "Boss Maglietta Uomo · Te_interlock 10262456 01.",
+        "price": {
+          "amount": 37.34,
+          "currency": "EUR",
+          "checkedAt": 1798021293002,
+          "expiresAt": 1798028493002
+        }
+      }
+    },
+    {
       "id": "aab743f38c811ac953db93531e598c95d30bf6a2192c74a3eea507c471619d22",
       "link": "https://www.amazon.it/dp/B01LY38C1Z?tag=amazt2-21",
       "description": null,
