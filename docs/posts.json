@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "aab743f38c811ac953db93531e598c95d30bf6a2192c74a3eea507c471619d22",
+      "link": "https://www.amazon.it/dp/B01LY38C1Z?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798021220917,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/811gvvd5qtL._AC_SL1500_.jpg",
+        "description": "Skechers Graceful Get Connected SneakerDonna · Easily transition from the gym to all day comfort wear with the SKECHERS Graceful - Get Connected shoe. Skech Knit Mesh one piece sporty fabric upper in a lace up athletic training sneaker with stitching and overlay accents. Memory…",
+        "price": {
+          "amount": 46.8,
+          "currency": "EUR",
+          "checkedAt": 1798021224816,
+          "expiresAt": 1798028424816
+        }
+      }
+    },
+    {
       "id": "9692677dc18e94bc5daf8b6c0b758eeaa47e90f5ff4a062aa8dc92ffd7b19775",
       "link": "https://www.amazon.it/dp/B0FDL67CDP?tag=amazt2-21",
       "description": null,
