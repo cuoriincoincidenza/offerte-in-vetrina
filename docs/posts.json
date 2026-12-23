@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "75405e9f8a5167adeaa3f58c3de8b89f4987896f3a21ee2813a3b5875f7cabad",
+      "link": "https://www.amazon.it/dp/B0GLJ62741?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798010688185,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71U9b5EIgML._AC_SL1500_.jpg",
+        "description": "Tommy Hilfiger TH X Cf1 Logo Fitted Tee Ww0ww52117 Maglietta S/S Donna (Pacco da 1) · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici…",
+        "price": {
+          "amount": 13.34,
+          "currency": "EUR",
+          "checkedAt": 1798010691681,
+          "expiresAt": 1798017891681
+        }
+      }
+    },
+    {
       "id": "0f07b08d5e5309ea737bdbb32447de98d84492c2e6dc43288a6a0c4a1e9938b5",
       "link": "https://www.amazon.it/dp/B0GJ5XN8VP?tag=amazt2-21",
       "description": null,
