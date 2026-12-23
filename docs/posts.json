@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "014f4fc6e90ec11351766289a1567850ce86bd5c5272f8aacb149a84d3f7e8b1",
+      "link": "https://www.amazon.it/dp/B0FCKSJ63B?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798011775942,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/815EisslwjL._AC_SL1500_.jpg",
+        "description": "Michael Kors LG Satchel, Borsa Donna · La borsa LG Satchel combina eleganza e funzionalità, perfetta per ogni occasione.",
+        "price": {
+          "amount": 156.99,
+          "currency": "EUR",
+          "previous": 265,
+          "discount": 41,
+          "checkedAt": 1798011779401,
+          "expiresAt": 1798018979401
+        }
+      }
+    },
+    {
       "id": "8e22826576e94184b04e790f6544aee63bba383732a53804e279df1077cab532",
       "link": "https://www.amazon.it/dp/B0C4PN5N3B?tag=amazt2-21",
       "description": null,
