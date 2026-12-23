@@ -491,10 +491,10 @@
         "photo": "https://m.media-amazon.com/images/I/51M-9392O3L._AC_SL1500_.jpg",
         "description": "Wenger Itinera Set di 3 Valigie Rigide S/M/L, 33/62/99 l, Trolley, Argento · PRATICITÀ: Le valigie offrono una disposizione interna ben studiata con cinghie di compressione per stabilizzarne il contenuto. In questo modo abiti e accessori da viaggio restano sempre ben fissati e…",
         "price": {
-          "amount": 90.67,
+          "amount": 81.6,
           "currency": "EUR",
-          "checkedAt": 1798012897963,
-          "expiresAt": 1798020097963
+          "checkedAt": 1798034549782,
+          "expiresAt": 1798041749782
         }
       }
     },
@@ -509,8 +509,8 @@
         "price": {
           "amount": 20.83,
           "currency": "EUR",
-          "checkedAt": 1798012846371,
-          "expiresAt": 1798020046371
+          "checkedAt": 1798034516861,
+          "expiresAt": 1798041716861
         }
       }
     },
@@ -653,7 +653,8 @@
           "checkedAt": 1798011018968,
           "expiresAt": 1798018218968
         }
-      }
+      },
+      "expiredAt": 1798034483408
     },
     {
       "id": "a6f02d3363d2d946df4a644166635ab1267b523473525f0013b28de668a2e634",
