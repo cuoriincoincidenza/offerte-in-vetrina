@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "52c86df925952d86d0245ab5ec209c42315bc4f0151f27854a135b69a17e6f69",
+      "link": "https://www.amazon.it/dp/B0CR3G71KW?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798027386798,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71CWErrlGhL._AC_SL1500_.jpg",
+        "description": "Michael Kors 32R4G8EW6U-465 Empire Donna DENIM MULTI Taglia Unica · Lo stile Michael Kors in questa borsa a spalla.",
+        "price": {
+          "amount": 80.33,
+          "currency": "EUR",
+          "checkedAt": 1798027390280,
+          "expiresAt": 1798034590280
+        }
+      }
+    },
+    {
       "id": "6b06c711e7ed0b5dd1005102b4eff339b9bc88b7344bf6d03c05e6ac7dd4703b",
       "link": "https://www.amazon.it/dp/B0DJDRCJM8?tag=amazt2-21",
       "description": null,
