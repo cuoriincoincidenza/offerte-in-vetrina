@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "8e22826576e94184b04e790f6544aee63bba383732a53804e279df1077cab532",
+      "link": "https://www.amazon.it/dp/B0C4PN5N3B?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798010762450,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/614alh3azFL._AC_SL1500_.jpg",
+        "description": "Nike Uomo Form Dri-FIT Hooded Versatile Jacket · Pensata per corsa, allenamento e yoga, questa giacca elastica e traspirante al sudore è progettata per aiutarti a restare fresco durante tutto l'allenamento. Dal taglio comodo, questa giacca con cappuccio e zip integrale tiene a…",
+        "price": {
+          "amount": 38.3,
+          "currency": "EUR",
+          "previous": 45.23,
+          "discount": 15,
+          "checkedAt": 1798010765740,
+          "expiresAt": 1798017965740
+        }
+      }
+    },
+    {
       "id": "6ad1798a15e0544e4dc917eed8364e8081ae60eaa2f2de2ff06e194890409f61",
       "link": "https://www.amazon.it/dp/B0DTKR1F2D?tag=amazt2-21",
       "description": null,
