@@ -182,8 +182,8 @@
         "price": {
           "amount": 21.53,
           "currency": "EUR",
-          "checkedAt": 1798010625123,
-          "expiresAt": 1798017825123
+          "checkedAt": 1798021428115,
+          "expiresAt": 1798028628115
         }
       }
     },
