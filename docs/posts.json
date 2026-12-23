@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "9392f7e7936e5a4950840eb7176328a9fe13cb4cb0b94a7d1361291368a808b5",
+      "link": "https://www.amazon.it/dp/B0D6NFTXJ7?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798034109996,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/516CN0bF3+L._AC_SL1024_.jpg",
+        "description": "Geox U Avery C Scarpe da ginnasticaUomo · Traspirante",
+        "price": {
+          "amount": 28.15,
+          "currency": "EUR",
+          "checkedAt": 1798034113413,
+          "expiresAt": 1798041313413
+        }
+      }
+    },
+    {
       "id": "25119390a3bf0f634bf19c0dc6a12a3c4ae0c931cf82430a0b0d16f3059954ee",
       "link": "https://www.amazon.it/dp/B0FR9GH96W?tag=amazt2-21",
       "description": null,
