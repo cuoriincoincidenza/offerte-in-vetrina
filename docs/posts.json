@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "ede872710c160b4c92801babb69f52cfded7a12d3cc5ed904ddad97ecf05ea0c",
+      "link": "https://www.amazon.it/dp/B0CZ7G3D3L?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798010585167,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71zsGIqCwfL._AC_SL1500_.jpg",
+        "description": "Fjällräven Expedition Fleece Hoodie W Maglia Lunga Donna (Pacco da 1) · Ideale come strato intermedio leggero nella stagione fredda o da solo in condizioni più calde.",
+        "price": {
+          "amount": 198,
+          "currency": "EUR",
+          "checkedAt": 1798010588582,
+          "expiresAt": 1798017788582
+        }
+      }
+    },
+    {
       "id": "003344b1689282c66e4a281ce1da42956ec385147d39bfebf40a778938f6fb02",
       "link": "https://www.amazon.it/dp/B0F9LPZQCK?tag=amazt2-21",
       "description": null,
