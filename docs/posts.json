@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "6b06c711e7ed0b5dd1005102b4eff339b9bc88b7344bf6d03c05e6ac7dd4703b",
+      "link": "https://www.amazon.it/dp/B0DJDRCJM8?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798027349597,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51tCGJy-4PL._AC_SL1200_.jpg",
+        "description": "PUMA Graphic Varsity Tee Magliette Unisex - Adulto (Pacco da 1) · Maglietta GRAFICA Varsity",
+        "price": {
+          "amount": 5.8,
+          "currency": "EUR",
+          "checkedAt": 1798027353103,
+          "expiresAt": 1798034553103
+        }
+      }
+    },
+    {
       "id": "9f288fef4d605aa9eac78bb41c0ef819f38fcf59be383cbfd643a535ec930eaa",
       "link": "https://www.amazon.it/dp/B0CXN63ZRF?tag=amazt2-21",
       "description": null,
