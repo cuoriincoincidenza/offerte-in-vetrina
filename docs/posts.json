@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "6ad1798a15e0544e4dc917eed8364e8081ae60eaa2f2de2ff06e194890409f61",
+      "link": "https://www.amazon.it/dp/B0DTKR1F2D?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798010724795,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71JiSSclZdL._AC_SL1500_.jpg",
+        "description": "HUGO - Millie_hobo, Hobo Bag Donna · Lavorazione di alta qualità.",
+        "price": {
+          "amount": 41.3,
+          "currency": "EUR",
+          "checkedAt": 1798010728293,
+          "expiresAt": 1798017928293
+        }
+      }
+    },
+    {
       "id": "75405e9f8a5167adeaa3f58c3de8b89f4987896f3a21ee2813a3b5875f7cabad",
       "link": "https://www.amazon.it/dp/B0GLJ62741?tag=amazt2-21",
       "description": null,
