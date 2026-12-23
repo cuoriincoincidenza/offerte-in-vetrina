@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "9f288fef4d605aa9eac78bb41c0ef819f38fcf59be383cbfd643a535ec930eaa",
+      "link": "https://www.amazon.it/dp/B0CXN63ZRF?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798023771633,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/41a6GPN1Y3L._AC_SY879_.jpg",
+        "description": "Doubleton Russet Red",
+        "price": {
+          "amount": 9.51,
+          "currency": "EUR",
+          "checkedAt": 1798023775111,
+          "expiresAt": 1798030975111
+        }
+      }
+    },
+    {
       "id": "a63b8873734ffe3d938ab5d05dc945815f5ed1abcd988814b53edb65c621ea0c",
       "link": "https://www.amazon.it/dp/B0FY6K3FJ9?tag=amazt2-21",
       "description": null,
