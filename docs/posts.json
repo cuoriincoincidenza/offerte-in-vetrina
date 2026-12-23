@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "9692677dc18e94bc5daf8b6c0b758eeaa47e90f5ff4a062aa8dc92ffd7b19775",
+      "link": "https://www.amazon.it/dp/B0FDL67CDP?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798020258499,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71igMLeoDkL._AC_SL1500_.jpg",
+        "description": "Tommy Hilfiger Uomo Regular Tapered Harlem Ted Blue Mw0mw42324 Affusolato · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici sono…",
+        "price": {
+          "amount": 20.01,
+          "currency": "EUR",
+          "previous": 24.26,
+          "discount": 18,
+          "checkedAt": 1798020262100,
+          "expiresAt": 1798027462100
+        }
+      }
+    },
+    {
       "id": "b64fb780690ee1d73c5522bf027896bf3c894ce9156c9b48a97783fd75af1d37",
       "link": "https://www.amazon.it/dp/B0G451HHYR?tag=amazt2-21",
       "description": null,
