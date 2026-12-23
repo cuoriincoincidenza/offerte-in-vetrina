@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "b64fb780690ee1d73c5522bf027896bf3c894ce9156c9b48a97783fd75af1d37",
+      "link": "https://www.amazon.it/dp/B0G451HHYR?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798016710386,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71pv1KA3uvL._AC_SL1500_.jpg",
+        "description": "Asics Gel-Cumulus 28 Scarpe da runningDonna · La GEL-CUMULUS 28 è una scarpa da running progettata per offrire comfort e prestazioni eccellenti su lunghe distanze. Dotata di una tomaia in materiale sintetico traspirante e una suola ammortizzata con tecnologia GEL, questa scarpa…",
+        "price": {
+          "amount": 89.95,
+          "currency": "EUR",
+          "previous": 150,
+          "discount": 40,
+          "checkedAt": 1798016714097,
+          "expiresAt": 1798023914097
+        }
+      }
+    },
+    {
       "id": "366814c76c32f9893ffbc7bc3c7443ba339967f5912305964f57e16eb17a5f6e",
       "link": "https://www.amazon.it/dp/B0F34GSSR9?tag=amazt2-21",
       "description": null,
