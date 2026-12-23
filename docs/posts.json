@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "0f07b08d5e5309ea737bdbb32447de98d84492c2e6dc43288a6a0c4a1e9938b5",
+      "link": "https://www.amazon.it/dp/B0GJ5XN8VP?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798010621741,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71RFPUC8xTL._AC_SL1500_.jpg",
+        "description": "Levi's Lse_gr Everyday Crew 2.0 T-Shirt Donna (Pacco da 1) · Levi's GR Everyday CREW 2.0 - Maglietta da donna, colore: nero",
+        "price": {
+          "amount": 21.53,
+          "currency": "EUR",
+          "checkedAt": 1798010625123,
+          "expiresAt": 1798017825123
+        }
+      }
+    },
+    {
       "id": "ede872710c160b4c92801babb69f52cfded7a12d3cc5ed904ddad97ecf05ea0c",
       "link": "https://www.amazon.it/dp/B0CZ7G3D3L?tag=amazt2-21",
       "description": null,
