@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "003344b1689282c66e4a281ce1da42956ec385147d39bfebf40a778938f6fb02",
+      "link": "https://www.amazon.it/dp/B0F9LPZQCK?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798009743260,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/81Kl+TvxSmL._AC_SL1500_.jpg",
+        "description": "Columbia Drainmaker XTR, Scarpe da Scoglio E Immersione Donna",
+        "price": {
+          "amount": 40.1,
+          "currency": "EUR",
+          "previous": 90,
+          "discount": 55,
+          "checkedAt": 1798009745641,
+          "expiresAt": 1798016945641
+        }
+      }
+    },
+    {
       "id": "9e936ea63f3b14bb8ff825ffaa5d941a4addafe878dc32f75c209c7cf12a20fc",
       "link": "https://www.amazon.it/dp/B071DM6C5D?tag=amazt2-21",
       "description": null,
