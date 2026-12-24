@@ -197,8 +197,8 @@
         "price": {
           "amount": 26.9,
           "currency": "EUR",
-          "checkedAt": 1798111028530,
-          "expiresAt": 1798118228530
+          "checkedAt": 1798123582068,
+          "expiresAt": 1798130782068
         }
       }
     },
@@ -469,8 +469,8 @@
         "price": {
           "amount": 40.1,
           "currency": "EUR",
-          "checkedAt": 1798100370087,
-          "expiresAt": 1798107570087
+          "checkedAt": 1798123680061,
+          "expiresAt": 1798130880061
         }
       }
     },
@@ -540,8 +540,8 @@
         "price": {
           "amount": 8.99,
           "currency": "EUR",
-          "checkedAt": 1798100107039,
-          "expiresAt": 1798107307039
+          "checkedAt": 1798123483954,
+          "expiresAt": 1798130683954
         }
       }
     },
@@ -557,8 +557,8 @@
         "price": {
           "amount": 2.39,
           "currency": "EUR",
-          "checkedAt": 1798100173272,
-          "expiresAt": 1798107373272
+          "checkedAt": 1798123550142,
+          "expiresAt": 1798130750142
         }
       }
     },
@@ -664,8 +664,8 @@
         "price": {
           "amount": 81.6,
           "currency": "EUR",
-          "checkedAt": 1798100336926,
-          "expiresAt": 1798107536926
+          "checkedAt": 1798123648049,
+          "expiresAt": 1798130848049
         }
       }
     },
@@ -678,10 +678,10 @@
         "photo": "https://m.media-amazon.com/images/I/71Eb3j7EklL._AC_SL1500_.jpg",
         "description": "Tommy Hilfiger - Denton 1985 Pima Cotton Mw0mw25964, Pantaloni Chino Uomo · L'apice dell'offerta di prodotti Tommy Hilfiger è sofisticata ed elevata, fondendo l'eredità americana del marchio con influenze contemporanee e un tocco di moda giocoso. I classici storici sono…",
         "price": {
-          "amount": 20.83,
+          "amount": 18.75,
           "currency": "EUR",
-          "checkedAt": 1798100303969,
-          "expiresAt": 1798107503969
+          "checkedAt": 1798123615103,
+          "expiresAt": 1798130815103
         }
       }
     },
