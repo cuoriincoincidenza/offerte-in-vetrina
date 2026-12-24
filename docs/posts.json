@@ -178,8 +178,8 @@
         "price": {
           "amount": 37.34,
           "currency": "EUR",
-          "checkedAt": 1798075354126,
-          "expiresAt": 1798082554126
+          "checkedAt": 1798105394973,
+          "expiresAt": 1798112594973
         }
       }
     },
@@ -367,8 +367,8 @@
         "price": {
           "amount": 198,
           "currency": "EUR",
-          "checkedAt": 1798075450769,
-          "expiresAt": 1798082650769
+          "checkedAt": 1798105427846,
+          "expiresAt": 1798112627846
         }
       }
     },
@@ -419,8 +419,8 @@
           "currency": "EUR",
           "previous": 70,
           "discount": 50,
-          "checkedAt": 1798059925717,
-          "expiresAt": 1798067125717
+          "checkedAt": 1798105362019,
+          "expiresAt": 1798112562019
         }
       }
     },
