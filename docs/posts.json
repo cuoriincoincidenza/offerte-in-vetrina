@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "8495fdcdcaea037feed6630ee041a90c33df31f3e38d6c85fe55f8956970d4f8",
+      "link": "https://www.amazon.it/dp/B0D8KDCBYL?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798106968593,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71+L4Y7DGOL._AC_SL1500_.jpg",
+        "description": "Eastpak SPRINGER Marsupio, WINE BURGUNDY · Scomparto principale dotato di spazio posteriore con cerniera per carte o contanti",
+        "price": {
+          "amount": 9.99,
+          "currency": "EUR",
+          "checkedAt": 1798106972442,
+          "expiresAt": 1798114172442
+        }
+      }
+    },
+    {
       "id": "795511700be07ad5ab397bbced903fbe6fc318bf4a5eea08ed838c41c620537d",
       "link": "https://www.amazon.it/dp/B0FX3HKT38?tag=amazt2-21",
       "description": null,
