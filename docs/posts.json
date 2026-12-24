@@ -65,7 +65,8 @@
           "checkedAt": 1798087076373,
           "expiresAt": 1798094276373
         }
-      }
+      },
+      "expiredAt": 1798103379960
     },
     {
       "id": "a784f14e02df5f98a14331ad68ece914e93b91128b8ace4e7563d9f03a0720a0",
@@ -877,8 +878,8 @@
           "currency": "EUR",
           "previous": 76.99,
           "discount": 57,
-          "checkedAt": 1798059482872,
-          "expiresAt": 1798066682872
+          "checkedAt": 1798103512489,
+          "expiresAt": 1798110712489
         }
       }
     },
