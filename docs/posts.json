@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "4290560025801b5b9125263bae3ba3bbbd0267b83f2a6a4a7fe18f27dabd0933",
+      "link": "https://www.amazon.it/dp/B0GVP1VXZM?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798107075474,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61uhVbNFmFL._AC_SL1500_.jpg",
+        "description": "Travelite NFL Borsa da Viaggio con Ruote Philadelphia Eagles, borsa da viaggio grande con ruote, manico telescopico e scomparto laterale separato, 79 x 36 x 39 cm, 112 L, 2,9 kg · READY FOR EVERY ROAD GAME: La borsa da viaggio con ruote NFL è il tuo compagno di squadra perfetto…",
+        "price": {
+          "amount": 73.68,
+          "currency": "EUR",
+          "checkedAt": 1798107078957,
+          "expiresAt": 1798114278957
+        }
+      }
+    },
+    {
       "id": "8495fdcdcaea037feed6630ee041a90c33df31f3e38d6c85fe55f8956970d4f8",
       "link": "https://www.amazon.it/dp/B0D8KDCBYL?tag=amazt2-21",
       "description": null,
