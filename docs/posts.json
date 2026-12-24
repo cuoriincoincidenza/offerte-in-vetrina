@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "500b44aa57af4cafb0d9bb495b16068afa5fa7065f3ee1cd46af0ae58d1e3d7c",
+      "link": "https://www.amazon.it/dp/B0DK295Q5F?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798096174150,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/61glr-ZMwEL._AC_SL1500_.jpg",
+        "description": "Tommy Jeans Uomo Pantaloni da Jogging Austin Eleganti",
+        "price": {
+          "amount": 17.3,
+          "currency": "EUR",
+          "checkedAt": 1798096176740,
+          "expiresAt": 1798103376740
+        }
+      }
+    },
+    {
       "id": "950a903f1626a9014bf12846418d37838af7e733a94b6895a7643499456d40a2",
       "link": "https://www.amazon.it/dp/B0F2F9R5ZJ?tag=amazt2-21",
       "description": null,
