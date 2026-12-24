@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "17736d135e5ce31d78239d4c925db22e55da8639d3d284fb01c38e323f2c9299",
+      "link": "https://www.amazon.it/dp/B0GFY571RM?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798100888451,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51cxbN8RymL._AC_SL1200_.jpg",
+        "description": "Michael Kors - Zoe, Borsa a Spalla Donna · Compatta ed elegante, la pochette Zoe è realizzata in pelle martellata e presenta una silhouette strutturata impreziosita da tasche esterne che combinano funzionalità e un tocco di stile rétro. La tracolla convertibile ti permette di…",
+        "price": {
+          "amount": 74.99,
+          "currency": "EUR",
+          "checkedAt": 1798100891801,
+          "expiresAt": 1798108091801
+        }
+      }
+    },
+    {
       "id": "500b44aa57af4cafb0d9bb495b16068afa5fa7065f3ee1cd46af0ae58d1e3d7c",
       "link": "https://www.amazon.it/dp/B0DK295Q5F?tag=amazt2-21",
       "description": null,
