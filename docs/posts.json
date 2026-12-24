@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "90ef2d401f14fc5c252da78463f5e058ea467ee658338bdc73a6d00342c238a8",
+      "link": "https://www.amazon.it/dp/B0CX4Z1FN4?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798107112130,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51ZC0e-hKTL._AC_SL1000_.jpg",
+        "description": "Michael Kors Orologio Sage da donna, movimento al quarzo a tre lancette con cinturino in acciaio inossidabile o in pelle",
+        "price": {
+          "amount": 78.91,
+          "currency": "EUR",
+          "previous": 93.91,
+          "discount": 16,
+          "checkedAt": 1798107115595,
+          "expiresAt": 1798114315595
+        }
+      }
+    },
+    {
       "id": "4290560025801b5b9125263bae3ba3bbbd0267b83f2a6a4a7fe18f27dabd0933",
       "link": "https://www.amazon.it/dp/B0GVP1VXZM?tag=amazt2-21",
       "description": null,
