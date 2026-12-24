@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "8acf22e547fa8fe3afc9ffe9ca66c7f2af0ef09f10cfc0a8ec9296701b8d232d",
+      "link": "https://www.amazon.it/dp/B0GNN3VNMR?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798108113662,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/51Jhzq1tOFL._AC_SL1500_.jpg",
+        "description": "Guess Elba Sneaker Cupsole Low SNEAKERUomo",
+        "price": {
+          "amount": 48.99,
+          "currency": "EUR",
+          "checkedAt": 1798108116121,
+          "expiresAt": 1798115316121
+        }
+      }
+    },
+    {
       "id": "90ef2d401f14fc5c252da78463f5e058ea467ee658338bdc73a6d00342c238a8",
       "link": "https://www.amazon.it/dp/B0CX4Z1FN4?tag=amazt2-21",
       "description": null,
