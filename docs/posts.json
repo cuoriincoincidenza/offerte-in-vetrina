@@ -14,8 +14,8 @@
           "currency": "EUR",
           "previous": 33.89,
           "discount": 34,
-          "checkedAt": 1798110678626,
-          "expiresAt": 1798117878626
+          "checkedAt": 1798136032930,
+          "expiresAt": 1798143232930
         }
       }
     },
@@ -317,8 +317,8 @@
           "currency": "EUR",
           "previous": 150,
           "discount": 40,
-          "checkedAt": 1798110811564,
-          "expiresAt": 1798118011564
+          "checkedAt": 1798136000867,
+          "expiresAt": 1798143200867
         }
       }
     },
