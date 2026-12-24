@@ -2,6 +2,24 @@
   "version": 1,
   "posts": [
     {
+      "id": "7343737771883d18fa6f58e360c916c4fa7a111db28670c2da3792343521a267",
+      "link": "https://www.amazon.it/dp/B0FGJYFDTZ?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798110675244,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71QbdHnoDFL._AC_SL1500_.jpg",
+        "description": "Desigual Orchid Lacroix - Maglietta da Donna (Confezione da 1) · Desigual",
+        "price": {
+          "amount": 22.24,
+          "currency": "EUR",
+          "previous": 33.89,
+          "discount": 34,
+          "checkedAt": 1798110678626,
+          "expiresAt": 1798117878626
+        }
+      }
+    },
+    {
       "id": "8acf22e547fa8fe3afc9ffe9ca66c7f2af0ef09f10cfc0a8ec9296701b8d232d",
       "link": "https://www.amazon.it/dp/B0GNN3VNMR?tag=amazt2-21",
       "description": null,
