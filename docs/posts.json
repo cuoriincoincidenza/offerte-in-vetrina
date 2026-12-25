@@ -65,8 +65,8 @@
         "price": {
           "amount": 73.68,
           "currency": "EUR",
-          "checkedAt": 1798141251703,
-          "expiresAt": 1798148451703
+          "checkedAt": 1798167249245,
+          "expiresAt": 1798174449245
         }
       }
     },
@@ -98,8 +98,8 @@
         "price": {
           "amount": 37,
           "currency": "EUR",
-          "checkedAt": 1798148771946,
-          "expiresAt": 1798155971946
+          "checkedAt": 1798167053009,
+          "expiresAt": 1798174253009
         }
       }
     },
@@ -265,10 +265,10 @@
         "photo": "https://m.media-amazon.com/images/I/61hVvvw5rtL._AC_SL1500_.jpg",
         "description": "Boss Maglietta Uomo · Te_interlock 10262456 01.",
         "price": {
-          "amount": 37.34,
+          "amount": 36.94,
           "currency": "EUR",
-          "checkedAt": 1798137983366,
-          "expiresAt": 1798145183366
+          "checkedAt": 1798167085823,
+          "expiresAt": 1798174285823
         }
       }
     },
@@ -390,8 +390,8 @@
           "currency": "EUR",
           "previous": 45.23,
           "discount": 15,
-          "checkedAt": 1798141321081,
-          "expiresAt": 1798148521081
+          "checkedAt": 1798167150509,
+          "expiresAt": 1798174350509
         }
       }
     },
@@ -545,8 +545,8 @@
         "price": {
           "amount": 8.99,
           "currency": "EUR",
-          "checkedAt": 1798145112971,
-          "expiresAt": 1798152312971
+          "checkedAt": 1798167282176,
+          "expiresAt": 1798174482176
         }
       }
     },
@@ -685,8 +685,8 @@
         "price": {
           "amount": 18.75,
           "currency": "EUR",
-          "checkedAt": 1798123615103,
-          "expiresAt": 1798130815103
+          "checkedAt": 1798167348300,
+          "expiresAt": 1798174548300
         }
       }
     },
@@ -739,8 +739,8 @@
         "price": {
           "amount": 32.83,
           "currency": "EUR",
-          "checkedAt": 1798121636017,
-          "expiresAt": 1798128836017
+          "checkedAt": 1798167216377,
+          "expiresAt": 1798174416377
         }
       }
     },
@@ -755,8 +755,8 @@
         "price": {
           "amount": 11.72,
           "currency": "EUR",
-          "checkedAt": 1798121603866,
-          "expiresAt": 1798128803866
+          "checkedAt": 1798167183452,
+          "expiresAt": 1798174383452
         }
       }
     },
@@ -1042,8 +1042,8 @@
           "currency": "EUR",
           "previous": 19.99,
           "discount": 50,
-          "checkedAt": 1798117042871,
-          "expiresAt": 1798124242871
+          "checkedAt": 1798167117738,
+          "expiresAt": 1798174317738
         }
       }
     },
