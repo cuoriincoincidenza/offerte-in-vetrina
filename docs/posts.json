@@ -394,8 +394,8 @@
           "currency": "EUR",
           "previous": 45.23,
           "discount": 15,
-          "checkedAt": 1798188779351,
-          "expiresAt": 1798195979351
+          "checkedAt": 1798210393474,
+          "expiresAt": 1798217593474
         }
       }
     },
@@ -743,8 +743,8 @@
         "price": {
           "amount": 32.83,
           "currency": "EUR",
-          "checkedAt": 1798167216377,
-          "expiresAt": 1798174416377
+          "checkedAt": 1798210459383,
+          "expiresAt": 1798217659383
         }
       }
     },
@@ -757,10 +757,10 @@
         "photo": "https://m.media-amazon.com/images/I/41m9wRlc5dL._AC_SL1500_.jpg",
         "description": "Hugo Blue2_naolo Maglia Uomo · BLUE2_Naolo",
         "price": {
-          "amount": 11.72,
+          "amount": 11.73,
           "currency": "EUR",
-          "checkedAt": 1798167183452,
-          "expiresAt": 1798174383452
+          "checkedAt": 1798210426442,
+          "expiresAt": 1798217626442
         }
       }
     },
