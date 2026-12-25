@@ -267,10 +267,10 @@
         "photo": "https://m.media-amazon.com/images/I/61hVvvw5rtL._AC_SL1500_.jpg",
         "description": "Boss Maglietta Uomo · Te_interlock 10262456 01.",
         "price": {
-          "amount": 36.94,
+          "amount": 26.85,
           "currency": "EUR",
-          "checkedAt": 1798167085823,
-          "expiresAt": 1798174285823
+          "checkedAt": 1798188712934,
+          "expiresAt": 1798195912934
         }
       }
     },
