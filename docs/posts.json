@@ -2,6 +2,23 @@
   "version": 1,
   "posts": [
     {
+      "id": "741cb8a1f28672baf3d5172ca897562bdd174ac867b28aac64d3fc6e0ec12be6",
+      "link": "https://www.amazon.it/dp/B0DQDB9HH6?tag=amazt2-21",
+      "description": null,
+      "titleFromLink": "Thermal Grizzly Putty Basic sostituzione",
+      "createdAt": 1798275757487,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71CjQKbgYlL._AC_SL1500_.jpg",
+        "description": "Thermal Grizzly TG Putty Basic 30g stucco termico VRAM VRM · STUCCO TERMICO PER VRAM E VRM – Alternativa flessibile ai pad termici su PCB e componenti di schede grafiche",
+        "price": {
+          "amount": 16.21,
+          "currency": "EUR",
+          "checkedAt": 1798275761366,
+          "expiresAt": 1798282961366
+        }
+      }
+    },
+    {
       "id": "7343737771883d18fa6f58e360c916c4fa7a111db28670c2da3792343521a267",
       "link": "https://www.amazon.it/dp/B0FGJYFDTZ?tag=amazt2-21",
       "description": null,
