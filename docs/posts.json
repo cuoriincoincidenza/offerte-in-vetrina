@@ -2,6 +2,22 @@
   "version": 1,
   "posts": [
     {
+      "id": "3d17cf93da37e540f9dc5294f25b9a491aa542ec0b8651bdbd947a450634df5a",
+      "link": "https://www.amazon.it/dp/B0HSXJ5ZMR?tag=amazt2-21",
+      "description": null,
+      "createdAt": 1798304485670,
+      "amazonPage": {
+        "photo": "https://m.media-amazon.com/images/I/71V8-nYrxgL._AC_SL1500_.jpg",
+        "description": "2 Pezzi Cuoci Uova Microonde, Cuociuova Microonde Resistente Calore, 2 Cavità Cuociuova per Micro-onde, Bicchieri Antiaderenti Uova Camicia, Cuoci-uova Riutilizzabile Micro-onde, Facile da Pulire (C) · 🍳【Materiale sicuro】Cuociuova microonde resistente calore realizzato con…",
+        "price": {
+          "amount": 16.99,
+          "currency": "EUR",
+          "checkedAt": 1798304489345,
+          "expiresAt": 1798311689345
+        }
+      }
+    },
+    {
       "id": "741cb8a1f28672baf3d5172ca897562bdd174ac867b28aac64d3fc6e0ec12be6",
       "link": "https://www.amazon.it/dp/B0DQDB9HH6?tag=amazt2-21",
       "description": null,
