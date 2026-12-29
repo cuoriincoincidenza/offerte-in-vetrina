@@ -527,12 +527,12 @@
         "photo": "https://m.media-amazon.com/images/I/71Sbwbl5xlL._AC_SL1500_.jpg",
         "description": "LIEBESKIND",
         "price": {
-          "amount": 25.69,
+          "amount": 23.63,
           "currency": "EUR",
           "previous": 27.52,
-          "discount": 7,
-          "checkedAt": 1798283762076,
-          "expiresAt": 1798290962076
+          "discount": 14,
+          "checkedAt": 1798543041282,
+          "expiresAt": 1798550241282
         }
       }
     },
