@@ -1087,10 +1087,10 @@
         "price": {
           "amount": 9.99,
           "currency": "EUR",
-          "previous": 19.99,
-          "discount": 50,
-          "checkedAt": 1798296780424,
-          "expiresAt": 1798303980424
+          "previous": 15.99,
+          "discount": 38,
+          "checkedAt": 1798642461949,
+          "expiresAt": 1798649661949
         }
       }
     },
