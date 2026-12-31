@@ -801,10 +801,10 @@
         "photo": "https://m.media-amazon.com/images/I/41m9wRlc5dL._AC_SL1500_.jpg",
         "description": "Hugo Blue2_naolo Maglia Uomo · BLUE2_Naolo",
         "price": {
-          "amount": 11.73,
+          "amount": 12.01,
           "currency": "EUR",
-          "checkedAt": 1798642597123,
-          "expiresAt": 1798649797123
+          "checkedAt": 1798729022679,
+          "expiresAt": 1798736222679
         }
       }
     },
