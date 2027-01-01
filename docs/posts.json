@@ -1286,10 +1286,10 @@
       "createdAt": 1797283664077,
       "amazonPage": {
         "price": {
-          "amount": 20.89,
+          "amount": 21.99,
           "currency": "EUR",
-          "checkedAt": 1798604832334,
-          "expiresAt": 1798612032334
+          "checkedAt": 1798777662298,
+          "expiresAt": 1798784862298
         }
       }
     },
